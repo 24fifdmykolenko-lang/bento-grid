@@ -1,0 +1,163 @@
+/* ================================
+   RESET & BASE STYLES
+   ================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  background-color: #f0f8e8;
+  color: #2d5016;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ================================
+   LAYOUT
+   ================================ */
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  padding: 2rem;
+}
+
+/* ================================
+   BLOG CARD COMPONENT
+   ================================ */
+
+.blog-card {
+  background-color: #fff;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  max-width: 25rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Category Badge */
+.blog-card__category {
+  display: inline-block;
+  background-color: #FF8C00;
+  color: #fff;
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Publication Date */
+.blog-card__date {
+  display: block;
+  font-size: 0.875rem;
+  color: #27AE60;
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+/* Article Title */
+.blog-card__title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #FF8C00;
+  margin-bottom: 1rem;
+  line-height: 1.3;
+}
+
+/* Article Description */
+.blog-card__description {
+  font-size: 1rem;
+  color: #2d5016;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+/* Author Information */
+.blog-card__author {
+  padding-top: 1rem;
+  border-top: 1px solid #e0e0e0;
+}
+
+.blog-card__author-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #FF8C00;
+}
+
+/* ================================
+   FOOTER
+   ================================ */
+
+.footer {
+  background-color: #f0f0f0;
+  padding: 1.5rem;
+  border-top: 1px solid #e0e0e0;
+}
+
+.footer__text {
+  font-size: 0.6875rem;
+  text-align: center;
+  color: #636e72;
+}
+
+.footer__link {
+  color: #27AE60;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer__link:hover {
+  color: #1E8449;
+  text-decoration: underline;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+   ================================ */
+
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .blog-card {
+    padding: 1rem;
+  }
+
+  .blog-card__title {
+    font-size: 1.5rem;
+  }
+
+  .blog-card__description {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .blog-card {
+    max-width: 100%;
+  }
+
+  .blog-card__title {
+    font-size: 1.25rem;
+  }
+}
